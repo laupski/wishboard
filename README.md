@@ -2,6 +2,8 @@
 
 A collaborative Kanban board accessible via SSH, built with Go using the [Charmbracelet](https://charm.sh/) ecosystem.
 
+![](assets/wishboard.png)
+
 ## Features
 
 - **SSH Access** - Connect to your Kanban board from any terminal using SSH
